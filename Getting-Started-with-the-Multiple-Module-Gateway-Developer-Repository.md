@@ -21,29 +21,14 @@ This skeleton repository contains all the essential files to get started with th
     rootProject.name = '<project name>'
     ```
 
-1.  Configure gateway URL and folder to export in _build.gradle_.
+1.  Configure gateway URL in _build.gradle_.
 
-    1. Windows
-
-        ```groovy
-        GatewayConnection {
-            url = 'https://<gateway ip>:18443/restman'
-        }
-        ```
-
-        In our case, we will be using our existing Gateway container's IP from `demo-gateway` to replace _\<gateway ip>_. If you are using a Windows machine, you have to use your docker machine IP and can retrieve it using the following command:
-
-        ```console
-        $ docker-machine ip
-        ```
-
-    1. Linux & Mac
-
-        ```groovy
-        GatewayConnection {
-            url = 'https://localhost:18443/restman'
-        }
-        ```
+    ```groovy
+    GatewayConnection {
+        url = 'https://localhost:18443/restman'
+    }
+    ```
+    If using Windows use docker machine IP instead of localhost
 
 1. Create 3 separate modules in the `root directory/` directory. Each module will be a separate set of policies that are required for export.
 
