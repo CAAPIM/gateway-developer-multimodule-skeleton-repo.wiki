@@ -15,13 +15,13 @@ Follow the steps below to configure the multi-module repository:
 ### (A) Preparing a repository for exporting policies
 This skeleton repository contains all the essential files to get started with the plugin. The main components of the repository are gradle files which are configured to use the plugin. The `docker-compose.yml` is used to deploy a test Gateway container for any local changes.
 
-1. Open _settings.gradle_ in `root directory/` and change the property `rootProject.name` to the project name of your choice.
+1. Name your project by setting `rootProject.name` in _settings.gradle_ file in `root directory/`.
 
     ```groovy
     rootProject.name = '<project name>'
     ```
 
-1.  Open and configure _build.gradle_ based on if you are using Windows or Linux & Mac.
+1.  Configure gateway URL and folder to export in _build.gradle_.
 
     1. Windows
 
