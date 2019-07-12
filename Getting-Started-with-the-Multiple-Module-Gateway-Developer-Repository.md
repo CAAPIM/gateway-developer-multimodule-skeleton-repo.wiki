@@ -23,6 +23,7 @@ This skeleton repository contains all the essential files to get started with th
 
 1.  Configure gateway URL in _build.gradle_.
 
+    In our case, we will be using our existing Gateway container from `demo-gateway`.
     ```groovy
     GatewayConnection {
         url = 'https://localhost:18443/restman'
