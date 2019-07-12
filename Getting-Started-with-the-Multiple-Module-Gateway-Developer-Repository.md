@@ -8,6 +8,8 @@
 
 <br/>
 
+The steps to create a multi-module developer repository are very similar to the steps in creating a single-module developer repository, with the exception of two additions: configuring environment variables and adding bundle dependencies.
+
 Follow the steps below to configure the multi-module repository:
 
 ### (A) Preparing a repository for exporting policies
